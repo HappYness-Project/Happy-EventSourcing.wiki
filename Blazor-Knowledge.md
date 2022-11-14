@@ -1,5 +1,10 @@
 # Blazor elements
 
+Picture from microsoft(https://learn.microsoft.com/en-us/aspnet/core/blazor/components/lifecycle?view=aspnetcore-7.0)
+![image](https://user-images.githubusercontent.com/22693265/201564644-2a667381-06cf-4b06-91b5-31dba721c4e8.png)
+
+
+
 ## Components
 - Balzor allows user to pass context from a parent component to a child using Parameter attributes.
 - A component in blazor can use as either a standalone component, or an entire page with its own route.
@@ -7,8 +12,10 @@
 ## RenderFragment
 
 
+## OnParametersSet
+The way of setting the parameter when the component gets the parameter from its parent component.
 
-
+https://www.youtube.com/watch?v=HVPVgy8QaFg
 
 
 ## Good ref
