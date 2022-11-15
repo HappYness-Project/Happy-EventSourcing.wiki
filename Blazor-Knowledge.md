@@ -18,6 +18,11 @@ The way of setting the parameter when the component gets the parameter from its 
 https://www.youtube.com/watch?v=HVPVgy8QaFg
 
 
+## Blazor - render tree construction.
+Blazor render trees manually with [RenderTreeBuilder]
+
+
+
 ## Good ref
 * https://github.com/patrickgod/BlazorEcommerce
 * http://www.binaryintellect.net/articles/c5feae9d-0dcc-419a-a4c8-1cd93379ab8a.aspx
