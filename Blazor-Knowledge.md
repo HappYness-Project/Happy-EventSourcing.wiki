@@ -8,6 +8,15 @@ Picture from microsoft(https://learn.microsoft.com/en-us/aspnet/core/blazor/comp
 ## Components
 - Balzor allows user to pass context from a parent component to a child using Parameter attributes.
 - A component in blazor can use as either a standalone component, or an entire page with its own route.
+### How to update parent component from the child component?
+A component can only change its own state, so if a child wants to update a parent, the parent passes a delegate to the child that the child calls to update the parents state. For this case, using `Action` or `Func` could be used or you can choose to use `Eventcallback`.
+`EventCallbacks` are suitable in which we have nested components and we need a child component to trigger a parent components method upon a certain event. 
+
+2. Cascading values
+3. State Container
+
+
+
 
 ## RenderFragment
 
