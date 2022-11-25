@@ -7,3 +7,6 @@ By recording our daily life, the user will notice what they are good at, and wha
 
 In addition to what I've mentioned above, this application will give you some indication how you can find happiness throughout our lives. I don't know what is your goal and what is your source of happiness, but we will figure it out together. "Little by little, but a little becomes a lot"
 
+## Objective of this application
+* Build the SaaS app for Development knowledge storage.
+* Build the effective Task management app for the individual.
