@@ -10,3 +10,5 @@ In addition to what I've mentioned above, this application will give you some in
 ## Objective of this application
 * Build the SaaS app for Development knowledge storage.
 * Build the effective Task management app for the individual.
+* Generate monthly report.
+* Knowledge storage for developers
