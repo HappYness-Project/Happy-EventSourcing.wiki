@@ -35,6 +35,13 @@ https://www.youtube.com/watch?v=HVPVgy8QaFg
 Blazor render trees manually with [RenderTreeBuilder]
 
 
+## State Management
+- The ability to access the same data in different components
+- Let our components know the state has been changed. 
+
+### Cascading State Parameter.
+
+
 
 ## Good ref
 * https://github.com/patrickgod/BlazorEcommerce
