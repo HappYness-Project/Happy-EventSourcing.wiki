@@ -10,6 +10,7 @@ In addition to what I've mentioned above, this application will give you some in
 ## Objective of this application
 * Build the SaaS app for Development knowledge storage.
 * Build the effective Task management app for the individual.
+* Build the application for composite UI based on Microservices
 * Generate monthly report.
 * Help reviewing process - What has been studied and did I review?
 * Knowledge storage for developers
