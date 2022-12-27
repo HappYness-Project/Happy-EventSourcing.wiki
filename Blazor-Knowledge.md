@@ -51,3 +51,12 @@ Blazor render trees manually with [RenderTreeBuilder]
 * https://www.c-sharpcorner.com/article/renderfragment-in-blazor/
 * https://github.com/Blazored
 * 
+
+
+### Study this please!
+
+
+* https://www.youtube.com/watch?v=kg6JBEFu_kc
+* https://www.hwca.com/opinion/how-can-startup-founders-build-their-network-and-get-support/
+* https://stackoverflow.com/questions/69558006/how-can-i-trigger-refresh-my-main-razor-page-from-all-of-its-sub-components-wit
+
