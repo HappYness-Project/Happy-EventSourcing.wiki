@@ -17,3 +17,7 @@ Remove all “Exited” containers:
 Remove all images matching a name:
 
 `docker rmi $(docker images | grep MYNAME_ | awk '{print $3}')`
+
+
+![image](https://user-images.githubusercontent.com/22693265/215002890-39445f6f-b661-44f9-8070-a88df89568a9.png)
+
