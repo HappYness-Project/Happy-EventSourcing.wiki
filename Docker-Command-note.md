@@ -21,3 +21,8 @@ Remove all images matching a name:
 
 ![image](https://user-images.githubusercontent.com/22693265/215002890-39445f6f-b661-44f9-8070-a88df89568a9.png)
 
+
+
+#### Docker Log check
+`docker logs --tail 50 --follow --timestamps {Container name}`
+
