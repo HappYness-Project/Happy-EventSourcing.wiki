@@ -1,2 +1,6 @@
 # Mediator pattern.
 It defines an object that encapsulates how a set of objects interact and it is considered to be a behavioral pattern due to the way it can alter the program's running behavior. It allows to interact with each other without knowing each other's behavior so it helps maintain of the code by loose coupling.
+
+
+
+# CQRS - Read models.
