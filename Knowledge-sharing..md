@@ -17,6 +17,9 @@ https://kisztof.medium.com/bounded-context-ddd-series-part-5-f1027132d434
 
 For the Unit testing, many applications use some  tools for Continuous Integration, allowing engineers to run unit tests.
 
+Ref https://fortegrp.com/the-importance-of-unit-testing/
+
+
 ## Coding pattern for Unit testing
 `UnitOfWork_StateUnderTests_ExpectedBehavior`
 * Unit Of Work - The name of the method(or project being tested)
