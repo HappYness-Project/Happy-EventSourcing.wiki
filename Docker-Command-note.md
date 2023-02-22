@@ -26,3 +26,13 @@ Remove all images matching a name:
 #### Docker Log check
 `docker logs --tail 50 --follow --timestamps {Container name}`
 
+
+# Docker Desktop Issues.
+
+## Docker Desktop - lxssManager hangs in stopping
+
+### Cause
+![image](https://user-images.githubusercontent.com/22693265/220522114-d12607dd-8d83-4140-9468-ef68b9e35210.png)
+
+### Solution
+https://stackoverflow.com/questions/70567543/cant-restart-wsl2-lxssmanager-hangs-in-stopping-state-how-to-restart
