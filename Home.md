@@ -18,12 +18,4 @@ In addition to what I've mentioned above, this application will give you some in
 
 - We are living in the era in which we need to record and share with others.
 
-## Question for myself.
-1. 내가 만들려는 프로그램의 본질은 무엇인가?
-2. 기존의 솔루션들 중 어떤것들을 내가 이용할 수 있을까?
-3. 고객의 문제를 파악하고 니즈를 파악했는가? - 고객의 니즈를 먼저 확인하기 위해 솔루션을 통해 랜딩 페이지를 만들어서 확인을 해 보아라.
-진짜 비즈니스를 하고 싶다면 "꼭 필요한 것일까"라는 의문을 항상 가지고 생각해라. 남에게 보이기 식으로 비즈니스를 하지 말 것.
-
-
-1. 소프트웨어의 활용 접근성이 매우 중요함. - 2. 목적 지향적을로 소프트 웨어가 바뀌었다.
 
