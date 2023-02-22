@@ -35,4 +35,9 @@ Remove all images matching a name:
 ![image](https://user-images.githubusercontent.com/22693265/220522114-d12607dd-8d83-4140-9468-ef68b9e35210.png)
 
 ### Solution
+Type this: `tasklist /svc /fi "imagename eq svchost.exe" | findstr LxssManager`
+> Grab the returned PID, then run task manager as administrator, in the details tab, search for the svchost.exe containing the PID, right click it and select 'end process tree'.
+
+
+Ref:
 https://stackoverflow.com/questions/70567543/cant-restart-wsl2-lxssmanager-hangs-in-stopping-state-how-to-restart
