@@ -38,6 +38,6 @@ Remove all images matching a name:
 Type this: `tasklist /svc /fi "imagename eq svchost.exe" | findstr LxssManager`
 > Grab the returned PID, then run task manager as administrator, in the details tab, search for the svchost.exe containing the PID, right click it and select 'end process tree'.
 
-https://fortegrp.com/the-importance-of-unit-testing/
+
 Ref:
 https://stackoverflow.com/questions/70567543/cant-restart-wsl2-lxssmanager-hangs-in-stopping-state-how-to-restart
