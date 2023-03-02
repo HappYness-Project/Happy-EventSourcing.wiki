@@ -41,3 +41,9 @@ Type this: `tasklist /svc /fi "imagename eq svchost.exe" | findstr LxssManager`
 
 Ref:
 https://stackoverflow.com/questions/70567543/cant-restart-wsl2-lxssmanager-hangs-in-stopping-state-how-to-restart
+
+
+
+## How to check kafka version
+
+![image](https://user-images.githubusercontent.com/22693265/222520220-bc7a600a-efa4-4af7-b700-e52e2327e870.png)
