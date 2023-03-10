@@ -15,3 +15,6 @@ Then you will see this screen.
 After that, the login screen will pop up and it will request username and password.
 If login was successful, then it will show this page.
 ![image](https://user-images.githubusercontent.com/22693265/224440409-f146070e-d606-4bf9-85c1-402acd12bead.png)
+
+
+<img width="1544" alt="image" src="https://user-images.githubusercontent.com/22693265/224445216-58030cb5-0671-41bd-aff3-ffdab922374b.png">
