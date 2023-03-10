@@ -1,4 +1,4 @@
-# How-To 
+# Using Postman
 1. Create an user account throgh Identity
 
 ![image](https://user-images.githubusercontent.com/22693265/217706165-146e5ccf-9dc4-4c14-b66e-062452782f86.png)
