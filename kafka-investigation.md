@@ -7,3 +7,5 @@ https://hub.docker.com/r/bitnami/kafka/
 
 
 application code will need to use bootstrap.servers=kafka:9092
+
+https://betterprogramming.pub/kafka-with-java-spring-and-docker-asynchronous-communication-between-microservices-e1d00e120831
