@@ -25,3 +25,9 @@ Ref https://fortegrp.com/the-importance-of-unit-testing/
 * Unit Of Work - The name of the method(or project being tested)
 * State Under Test - Show the input values for the method.
 * Expected Behavior - Represent the expected Return value based on the input.
+
+
+
+* Things to read for the team management..
+
+https://betterprogramming.pub/managing-team-health-tech-debt-and-avoiding-the-dreaded-rewrite-94878da7ca43
