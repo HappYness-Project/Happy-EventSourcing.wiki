@@ -14,3 +14,10 @@
 * https://github.com/Finaps/EventSourcing
 * https://github.com/oskardudycz/event-sourcing-on-prod-workshop
 * https://github.com/falberthen/EcommerceDDD
+* https://medium.com/nexa-digital/my-journey-into-cqrs-and-event-sourcing-4bd7d0c1c670
+* https://mahedee.net/Application-of-Event-Sourcing-using-aspnet-core-DDD-EF-EventStoreDB-and-SQL-Server/
+* https://medium.com/@arsalan.valoojerdi/idempotency-in-cqrs-es-projections-strategies-and-implementation-techniques-e21a7cd06575
+* https://www.cockroachlabs.com/blog/idempotency-and-ordering-in-event-driven-systems/
+* https://softwareengineering.stackexchange.com/questions/386671/how-to-handle-business-rules-that-are-uniqueness-constraints
+* https://www.corstianboerman.com/blog/2022-01-20/event-sourced-aggregates
+* https://discuss.lightbend.com/t/akka-persistence-and-uniqueness/10368/2
