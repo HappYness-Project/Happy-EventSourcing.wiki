@@ -1,0 +1,11 @@
+* https://github.com/oskardudycz/EventSourcing.NetCore
+* https://github.com/eugene-khyst/eventstoredb-event-sourcing/tree/main
+* https://www.confluent.io/blog/event-sourcing-outgrows-the-database/
+* https://codeopinion.com/domain-events-in-event-sourcing-not-exactly/
+* https://engincanv.github.io/ddd/domain-events/integration-events/event-driven-architecture/2023/08/05/domain-events-vs-integration-events.html
+* https://github.com/meysamhadeli/booking-microservices
+* https://getstorystream.com/blog/one-eventstore-per-service/
+* https://event-driven.io/en/event_stores_are_key_value_stores/
+* https://discuss.eventstore.com/t/multiple-bounded-contexts-sharing-one-event-store/4244
+* https://falberthen.github.io/posts/ecommerceddd-pt2/
+* https://github.com/AntonioFalcaoJr/EventualShop
