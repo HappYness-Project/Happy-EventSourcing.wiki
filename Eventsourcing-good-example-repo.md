@@ -9,3 +9,5 @@
 * https://discuss.eventstore.com/t/multiple-bounded-contexts-sharing-one-event-store/4244
 * https://falberthen.github.io/posts/ecommerceddd-pt2/
 * https://github.com/AntonioFalcaoJr/EventualShop
+* https://github.com/mizrael/SuperSafeBank
+* https://github.com/Finaps/EventSourcing
