@@ -1,3 +1,4 @@
+* https://www.continuousimprover.com/2018/05/building-projections-in-dotnet.html
 * https://github.com/oskardudycz/EventSourcing.NetCore
 * https://github.com/eugene-khyst/eventstoredb-event-sourcing/tree/main
 * https://www.confluent.io/blog/event-sourcing-outgrows-the-database/
