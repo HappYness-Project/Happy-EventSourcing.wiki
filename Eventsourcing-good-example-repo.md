@@ -11,3 +11,4 @@
 * https://github.com/AntonioFalcaoJr/EventualShop
 * https://github.com/mizrael/SuperSafeBank
 * https://github.com/Finaps/EventSourcing
+* https://github.com/oskardudycz/event-sourcing-on-prod-workshop
